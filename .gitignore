@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Generated audio output
+*.wav
+*.mp3
+*.ogg
+*.flac
+!docs/**/*.wav
+
+# TTS / model caches
+*.onnx
+*.onnx.json
+.cache/
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
