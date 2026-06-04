@@ -1,0 +1,20 @@
+# Core DSP / audio dependencies (required)
+numpy>=1.24
+librosa>=0.10
+pydub>=0.25.1
+soundfile>=0.12        # backend used by librosa to read/write audio
+
+# --- Optional, recommended local TTS engines -----------------------------
+# Install ONE of these for natural-sounding speech.  If neither is installed,
+# the project falls back to the 'espeak-ng' command-line tool (install via your
+# OS package manager, e.g. `sudo apt-get install espeak-ng`).
+#
+#   piper-tts          # lightweight, fast, very natural (needs a voice model)
+#   TTS                # Coqui TTS: multilingual + multi-speaker (heavier)
+#
+# They are left commented out so the base install stays small and dependency
+# conflicts are avoided.  Uncomment the one you want, or `pip install piper-tts`.
+# piper-tts>=1.2.0
+# TTS>=0.22.0
+
+# NOTE: pydub requires the `ffmpeg` binary to be installed on the system.
